@@ -1,3 +1,3 @@
 Another page
 
-Home
+[[Home]]
